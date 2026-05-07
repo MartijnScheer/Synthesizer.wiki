@@ -20,7 +20,15 @@ Input module lijkt alles aan te kloppen na testen MAAR! is nog digitaal.
 (!) Sequencer leek te werken, maar we weten niet hoe we hem instellen.
 
 ### **Notities LFO:**
-**(7-5-2026)** LFO werkt alleen output 2, output 1 zit aan de onderkant compleet los van de breadboard, het lijkt erop dat de huidige module (breadboard) ontworpen is na aanleiding van tijdsnood waarbij enkel gefocust werd op het maken van een enkel kanaal maar werkend systeem! Om dus beide kanalen werkende te krijgen, moet een gelijk soort bordje worden gemaakt, of een nieuwe pcb worden gerealiseerd met daarop mogelijkheid tot twee aansluitingen, raadpleeg voor deze module de documentatie van de LFO 2024/2025 om uit te zoeken wat makkelijker is.
+**(7-5-2026)** De LFO werkt momenteel alleen via output 2. Output 1 zit aan de onderzijde en is niet aangesloten op het breadboard. Het lijkt erop dat de huidige module onder tijdsdruk is ontworpen, waarbij de focus lag op één werkend kanaal.
+
+Om beide kanalen werkend te krijgen, zijn de meest voor de hand liggende opties:
+
+1. Een tweede vergelijkbaar bordje maken.
+2. Een nieuwe PCB ontwerpen met ondersteuning voor beide kanalen.
+
+**Raadpleeg de documentatie van de LFO 2024/2025 om te bepalen welke optie het meest praktisch is.**
+
 
 ### **Notities ADSR:**
 ADSR zijn nog onbekende fouten. 
