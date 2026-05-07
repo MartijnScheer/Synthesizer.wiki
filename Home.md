@@ -7,7 +7,7 @@ Uitleg per module (met bijvoorbeeld schemas)
 Verwijzen naar issues (dat de volgende groepen weten waar ze mee verder kunnen gaan)
 
 ## **Status:**
-**Notities VCO:**
+### **Notities VCO:**
 VCO module lijkt alles aan te kloppen na testen
 
 ### **Notities Eindversterker:**
