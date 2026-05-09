@@ -2,7 +2,11 @@ Welcome to the Synthesizer wiki!
 
 Inleiding
 
-Uitleg per module (met bijvoorbeeld schemas)
+#Uitleg per module (met bijvoorbeeld schemas)
+
+
+##ADSR Envelope generator
+<img width="1302" height="758" alt="Attack" src="https://github.com/user-attachments/assets/fec0ea78-0400-43a2-a497-f84082a3ff77" />
 
 Verwijzen naar issues (dat de volgende groepen weten waar ze mee verder kunnen gaan)
 
