@@ -105,14 +105,29 @@ Een LTP verschilversterker bestaat uit twee NPN transistoren welke via hun emitt
 Output van ADSR  0 - 8V
 
 ### Uitgangen
+<img width="513" height="675" alt="image" src="https://github.com/user-attachments/assets/c330bf08-3ccb-4254-a849-e46575c89590" />
+
 Envelope output: 0V – 5V (20 - 20kHz)
 
 <img width="509" height="225" alt="image" src="https://github.com/user-attachments/assets/f577598d-6d01-42d3-9870-5cc318b72634" />
 
-# Voltage controlled oscillator (VCO)
-<img width="253" height="336" alt="image" src="https://github.com/user-attachments/assets/a8d54021-5d08-4e27-a29a-64dd504702ce" />
+## Voltage controlled oscillator (VCO)
+
 De VCO module is ontwikkeld door Thijn Berkhoff en Ralph Hänninger tijdens het PIB project van 2024/2025. De VCO zet de inkomende stuurspanning (CV) om in een signaal met een bijbehorende frequentie. De frequentie reageert volgens de 1V/octaaf standaard, waardoor de module direct aangestuurd kan worden door het keyboard van de synthesizer, kijk bijvoorbeeld ook naar de afbeelding van de input module, tussen elk octaaf zit een volt verschil!
+## In- en uitgangssignalen
+
+### Ingangen
+CV Spanning: 0 tot 3.3V (zie input module)
+Voeding: ±12V
+
+### Uitgangen
+VCO output: tussen -2.2v en 2.2v
+Output frequentie: ligt aan de finetune en octaaf offset instellingen. Meestal rond de 50hz (nog even nameten!)
+
 ## Werking
+
+<img width="253" height="336" alt="image" src="https://github.com/user-attachments/assets/a8d54021-5d08-4e27-a29a-64dd504702ce" />
+
 Het ontwerp is opgebouwd uit drie hoofdonderdelen: de oscillator, de inputschakeling en het modulatiegebied. De kern van de module bestaat uit een zaagtandoscillator op basis van een comparator en integrator door middel van opamps. Door gebruik te maken van een converter met transistoren reageert de frequentie exponentieel op de ingangsspanning, waardoor de gewenste 1V/octaaf wordt bereikt.
 
 Vanuit de zaagtand worden vervolgens meerdere golfvormen gegenereerd. Door middel van een inverter en comparator kunnen naast de zaagtand ook een geïnverteerde zaagtand en een blokgolf worden geselecteerd. Daarnaast beschikt de module over schakelaars voor verschillende octaafbereiken en een "finetune" regeling waarmee de frequentie nauwkeurig kan worden afgesteld.
