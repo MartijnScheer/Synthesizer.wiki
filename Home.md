@@ -133,9 +133,10 @@ Voeding: ±12V
 
 ### Uitgangen
 VCO output: tussen -2.2v en 2.2v
+
 Output frequentie: ligt aan de finetune en octaaf offset instellingen. Meestal rond de 50hz (nog even nameten!)
 
-<img width="1137" height="917" alt="image" src="https://github.com/user-attachments/assets/bbc2506e-252d-4206-b5eb-ec150ac0c23c" />
+<img width="379" height="306" alt="image" src="https://github.com/user-attachments/assets/bbc2506e-252d-4206-b5eb-ec150ac0c23c" />
 
 # Input Module
 
