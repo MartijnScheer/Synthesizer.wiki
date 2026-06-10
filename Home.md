@@ -1,4 +1,6 @@
 # PROJECT SYNTHESIZER
+<img width="312" height="207" alt="image" src="https://github.com/user-attachments/assets/b2ea4d3d-0c79-49ab-b317-6fab1102fb9d" />
+
 # Gemaakt door:
 **PIB 2024/2025:**
 * Patrick van Ommen & Rick Smelt (INPUT)
@@ -29,29 +31,12 @@ Daarnaast worden de onderdelen die nog niet werken onderzocht en gerepareerd, pr
 # Uitleg per module
 
 ## ADSR Envelope generator
-### Beschrijving
+<img width="529" height="568" alt="image" src="https://github.com/user-attachments/assets/eeb63e0a-23df-4d8e-8751-d5897221b8f7" />
 
+Een ADSR envelope generator bepaalt hoe een geluid zich in de tijd ontwikkelt. Je kunt het zien als de “vorm” van een toon vanaf het moment dat een toets wordt ingedrukt tot het moment dat het geluid helemaal wegsterft. Dit is een belangrijk onderdeel van geluidssynthese, omdat het sterk bepaalt hoe natuurlijk, strak of elektronisch een geluid klinkt.
 De ADSR-module is een envelope generator die een variërende stuurspanning genereert op basis van een gate-signaal van het keyboard.
 
-Deze spanning bepaalt hoe het volume van een geluid verandert in de tijd.
-
-#### ADSR staat voor:
-
-Attack
-Decay
-Sustain
-Release
-
-## In- en uitgangssignalen
-### Ingangen
-
-Gate input: 0V / +3.3V
-Voeding: ±12V
-Potmeters: variabele weerstand
-
-### Uitgangen
-Envelope output: 0V – 5V
-Interne condensatorspanning: 0V – 8V
+ADSR staat voor Attack, Decay, Sustain & Release.
 
 ## Werking
 
@@ -80,18 +65,51 @@ afzonderlijke regeling van Attack, Decay, Sustain en Release
 correcte envelope-vorm
 instelbare timing en sustain-niveaus
 
+## In- en uitgangssignalen
+
+### Ingangen
+Gate input: 0V / +3.3V
+Voeding: ±12V
+Potmeters: variabele weerstand
+
+### Uitgangen
+Envelope output: 0V – 5V
+Interne condensatorspanning: 0V – 8V
 
 <img width="1069" height="477" alt="image" src="https://github.com/user-attachments/assets/8cb0fb94-fc95-4b3c-94cb-d627c811f5d8" />
 
+## Mixer
+Mengt verschillende audio signalen
 
-[Verwijzen naar issues (dat de volgende groepen weten waar ze mee verder kunnen gaan)]
+## Werking
+ De mixer is nodig om audiosignalen, afkomstig van andere modules (zoals een LFO) en optionele externe bronnen, samen te voegen en vervolgens door te sturen naar de VCA
+De schakeling is opgebouwd als een inverterende sommator, waarbij drie ingangen via 100kΩ-weerstanden worden samengebracht op de inverterende ingang van de opamp. Samen met de terugkoppelweerstand ook 100kΩ zorgt dit voor een gelijke versterking van 1 per kanaal. De signalen worden lineair gecombineerd en aan de uitgang geïnverteerd, zonder versterking of verzwakking.
+
+## In- en uitgangssignalen
+### Ingangen
+3X 0 - 5V
+### Uitgangen
+1X gemengd 0 - 5V
 
 
+## Voltage controlled amplifier (VCA)
+Een VCA(Voltage-Controlled Amplifier) is een module in een synthesizer die het geluidsniveau (amplitude) regelt op basis van een stuurspanning bijvoorbeeld de omhullende gegenereerd door de ADSR envelope generator. Een VCA wordt gebruikt om de intensiteit van een geluidssignaal te moduleren. De VCA versterkt de geluidssignalen die al gemengd zijn in de mixer. 
 ## Voltage controlled oscillator (VCO)
-### VCO Module
+<img width="253" height="336" alt="image" src="https://github.com/user-attachments/assets/a8d54021-5d08-4e27-a29a-64dd504702ce" />
 
+Dit design maakt gebruik van ‘Long tailed pair’  geschakelede NPN transistoren, toegepast in deze vorm wordt een verschilversterker gecreëerd. (zie foto schema hieronder)
+Een LTP verschilversterker bestaat uit twee NPN transistoren welke via hun emitters verbonden worden met een stroombron, in ons geval dient een stuurspanning met een serieweerstand als stroombron(zie R1 in het LTP schema). De collectors van de transistoren worden gezamenlijk gevoed via belastingsweerstanden naar de voedingsspanning(zie R2 en R3 in het LTP schema). De totale stroom blijft constant, de stroom per transistor is afhankelijk van het spanningsverschil tussen de basissen, dit is ook de input. Op de ene base zit V_(in-) en op de andere V_(in+ ).	 De output zit op de collectors, hoe groter het stroomverschil, hoe groter de spanning op de uitgang.
+
+<img width="324" height="335" alt="image" src="https://github.com/user-attachments/assets/42c2437e-2b7b-4adf-bc76-2adcbdc817af" />
+### Ingangen
+Output van ADSR  0 - 8V
+
+### Uitgangen
+Envelope output: 0V – 5V (20 - 20kHz)
+
+<img width="509" height="225" alt="image" src="https://github.com/user-attachments/assets/f577598d-6d01-42d3-9870-5cc318b72634" />
 De VCO module is ontwikkeld door Thijn Berkhoff en Ralph Hänninger tijdens het PIB project van 2024/2025. De VCO zet de inkomende stuurspanning (CV) om in een signaal met een bijbehorende frequentie. De frequentie reageert volgens de 1V/octaaf standaard, waardoor de module direct aangestuurd kan worden door het keyboard van de synthesizer, kijk bijvoorbeeld ook naar de afbeelding van de input module, tussen elk octaaf zit een volt verschil!
-
+## Werking
 Het ontwerp is opgebouwd uit drie hoofdonderdelen: de oscillator, de inputschakeling en het modulatiegebied. De kern van de module bestaat uit een zaagtandoscillator op basis van een comparator en integrator door middel van opamps. Door gebruik te maken van een converter met transistoren reageert de frequentie exponentieel op de ingangsspanning, waardoor de gewenste 1V/octaaf wordt bereikt.
 
 Vanuit de zaagtand worden vervolgens meerdere golfvormen gegenereerd. Door middel van een inverter en comparator kunnen naast de zaagtand ook een geïnverteerde zaagtand en een blokgolf worden geselecteerd. Daarnaast beschikt de module over schakelaars voor verschillende octaafbereiken en een "finetune" regeling waarmee de frequentie nauwkeurig kan worden afgesteld.
@@ -100,13 +118,11 @@ Het oorspronkelijke ontwerp was bedoeld als een dual VCO, waarbij twee oscillato
 
 De module is momenteel opgebouwd op breadboard, alleen de output 2 is aangesloten omdat er geen ruimte was voor een extra output op de module, het maken van de module op een PCB is dus erg aangeraden!
 
-### **Notities Eindversterker:**
-Eindversterker module lijkt alles aan te kloppen na testen,
-
-### **Notities Input:**
-### Input Module
+## Input Module
 
 De input module is oorspronkelijk ontwikkeld door Patrick van Ommen en Rick Smelt tijdens het PIB project van 2024/2025 waarin de hoofdwerking gerealiseerd is en verbeterd door Martijn Scheer tijdens het 2026 Elektronica project waarin de software verbeterd is en stappen voor het uitbreiding naar polyfoon zijn uitgewerkt.
+
+## Werking
 
 De module bestaat uit twee hoofdonderdelen: het ingebouwde keyboard en een schakelaar waarmee gekozen kan worden tussen de keyboard en een MIDI. Hierdoor kan de synthesizer zowel zelfstandig gebruikt worden als aangestuurd worden via MIDI. Op het moment van schrijven is deze werking helaas niet aanwezig. 
 Hoewel de hardware voor de MIDI aanwezig is, was de softwarematige verwerking van MIDI signalen aan het einde van de projecten van 2024/2025/2026 nog werkend.
@@ -115,6 +131,8 @@ Hoewel de hardware voor de MIDI aanwezig is, was de softwarematige verwerking va
 Het keyboard bestaat uit 25 toetsen die door een AVR128DB48-microcontroller worden uitgelezen. Wanneer een toets wordt ingedrukt, wordt de bijbehorende toonhoogte omgerekend naar een analoge spanning via de ingebouwde DAC van de microcontroller, zie de afbeelding hieronder. Daarnaast wordt een gate-signaal gegenereerd om aan te geven dat een toets actief is, de gate is een puls van 5v (op het moment van schrijven is er een bug? de gate lijkt nu 3.3v te zijn) en 10ms lang.
 
 ![alt](https://www.image2url.com/r2/default/images/1781092390880-23bcb144-f601-4c8c-bbcb-b64a81e20a21.png)
+
+## In- en uitgangssignalen
 
 De output van de input module bestaat uit een toonhoogtesignaal (CV) en een gate-signaal. Deze signalen worden doorgestuurd naar de andere modules van de synthesizer, zoals de VCO en ADSR, en vormen daarmee de basis voor het genereren van geluid.
 
@@ -178,6 +196,11 @@ Hogere resolutie voor toonopslag
 
 (!) Sequencer leek te werken, maar we weten niet hoe we hem instellen.
 
+
+### **Notities Eindversterker:**
+Eindversterker module lijkt alles aan te kloppen na testen,
+
+### **Notities Input:**
 ### **Notities LFO:**
 **(7-5-2026)** De LFO werkt momenteel alleen via output 2. Output 1 zit aan de onderzijde en is niet aangesloten op het breadboard. Het lijkt erop dat de huidige module onder tijdsdruk is ontworpen, waarbij de focus lag op één werkend kanaal.
 
