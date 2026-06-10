@@ -110,7 +110,7 @@ Envelope output: 0V – 5V (20 - 20kHz)
 
 <img width="509" height="225" alt="image" src="https://github.com/user-attachments/assets/f577598d-6d01-42d3-9870-5cc318b72634" />
 
-## Voltage controlled oscillator (VCO)
+# Voltage controlled oscillator (VCO)
 
 De VCO module is ontwikkeld door Thijn Berkhoff en Ralph Hänninger tijdens het PIB project van 2024/2025. De VCO zet de inkomende stuurspanning (CV) om in een signaal met een bijbehorende frequentie. De frequentie reageert volgens de 1V/octaaf standaard, waardoor de module direct aangestuurd kan worden door het keyboard van de synthesizer, kijk bijvoorbeeld ook naar de afbeelding van de input module, tussen elk octaaf zit een volt verschil!
 
