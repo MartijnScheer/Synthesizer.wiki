@@ -28,8 +28,8 @@ Daarnaast worden de onderdelen die nog niet werken onderzocht en gerepareerd, pr
 
 # Uitleg per module
 
-# # ADSR Envelope generator
-# # # Beschrijving
+## ADSR Envelope generator
+### Beschrijving
 
 De ADSR-module is een envelope generator die een variërende stuurspanning genereert op basis van een gate-signaal van het keyboard.
 
