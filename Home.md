@@ -35,25 +35,25 @@ De ADSR-module is een envelope generator die een variërende stuurspanning gener
 
 Deze spanning bepaalt hoe het volume van een geluid verandert in de tijd.
 
-####ADSR staat voor:
+#### ADSR staat voor:
 
 Attack
 Decay
 Sustain
 Release
 
-##In- en uitgangssignalen
-###Ingangen
+## In- en uitgangssignalen
+### Ingangen
 
 Gate input: 0V / +3.3V
 Voeding: ±12V
 Potmeters: variabele weerstand
 
-###Uitgangen
+### Uitgangen
 Envelope output: 0V – 5V
 Interne condensatorspanning: 0V – 8V
 
-##Werking
+## Werking
 
 Gate-trigger: Het gate-signaal van +3.3V wordt met transistoren omgezet naar een negatieve puls voor de trigger-pin van de NE555 timer.
 Hierdoor start de envelope.
