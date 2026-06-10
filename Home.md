@@ -88,7 +88,7 @@ De schakeling is opgebouwd als een inverterende sommator, waarbij drie ingangen 
 ## In- en uitgangssignalen
 ### Ingangen
 3X 0 - 5V
-### Uitgangen
+### Uitgangen (alleen via de VCA!)
 1X gemengd 0 - 5V
 
 
