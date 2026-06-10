@@ -1,4 +1,4 @@
-# # PROJECT SYNTHESIZER
+# PROJECT SYNTHESIZER
 # Gemaakt door:
 **PIB 2024/2025:**
 * Patrick van Ommen & Rick Smelt (INPUT)
@@ -56,6 +56,63 @@ Het keyboard bestaat uit 25 toetsen die door een AVR128DB48-microcontroller word
 De output van de input module bestaat uit een toonhoogtesignaal (CV) en een gate-signaal. Deze signalen worden doorgestuurd naar de andere modules van de synthesizer, zoals de VCO en ADSR, en vormen daarmee de basis voor het genereren van geluid.
 
 ### **Notities Sequencer:** 
+# Sequencer
+
+De sequencer is een onderdeel van een modulaire synthesizer. Het systeem leest analoge toonhoogte-signalen van een keyboard in, slaat deze digitaal op en speelt ze later herhalend af als een sequence.
+
+De sequencer ondersteunt meerdere modi:Recording, Play & Replace
+
+Daarnaast kan de afspeelsnelheid (BPM) aangepast worden met een potentiometer en geven LED’s visuele feedback over de huidige positie of status.
+
+# Werking
+Input
+De sequencer ontvangt twee signalen: Toonhoogte-signaal en Gate-signaal
+
+Het toonhoogte-signaal bepaalt welke noot gespeeld wordt.
+Het gate-signaal geeft aan wanneer een toets wordt ingedrukt.
+
+# ADC
+
+Het inkomende analoge toon-signaal wordt ingelezen via de ADC van de microcontroller.
+Omdat de ingangsspanning hoger kan zijn dan de maximale ADC-spanning, wordt eerst een spanningsdeler toegepast.
+
+# Opslag
+
+De gemeten toonwaardes worden opgeslagen in een array in het geheugen van de microcontroller.
+
+Elke stap in de sequence bevat een 10-bit waarde.
+
+DAC
+
+Tijdens het afspelen worden de opgeslagen waardes via de DAC terug omgezet naar een analoog spanningssignaal.
+
+Dit signaal wordt gebruikt om een VCO (Voltage Controlled Oscillator) aan te sturen.
+
+# Gate generatie
+
+Tijdens playback genereert de sequencer zelf een nieuw gate-signaal.
+
+Bij iedere nieuwe noot wordt de gate kort laag gemaakt en daarna weer hoog gezet, zodat externe modules weten dat een nieuwe toon gestart is.
+
+# States
+Recording: Leest ADC-waardes in en slaat deze op.
+Play: Speelt opgeslagen waardes af via de DAC.
+Replace: Speelt de huidige sequence af en overschrijft tegelijk bestaande noten.
+
+Tijdens testen bleek dat de uitgangsspanning een afwijking had van ongeveer 21–30% ten opzichte van de ideale toonstappen.
+
+Mogelijke oorzaken:
+
+ADC/DAC onnauwkeurigheid
+toleranties van weerstanden
+offset in de analoge versterking
+Mogelijke verbeteringen
+Microcontroller met nauwkeurigere ADC/DAC
+Weerstanden met lagere toleranties
+Softwarematige offset-correctie
+Hogere resolutie voor toonopslag
+
+
 (!) Sequencer leek te werken, maar we weten niet hoe we hem instellen.
 
 ### **Notities LFO:**
