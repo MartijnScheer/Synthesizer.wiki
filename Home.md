@@ -30,7 +30,7 @@ Daarnaast worden de onderdelen die nog niet werken onderzocht en gerepareerd, pr
 
 # Uitleg per module
 
-## ADSR Envelope generator
+# ADSR Envelope generator
 <img width="529" height="568" alt="image" src="https://github.com/user-attachments/assets/eeb63e0a-23df-4d8e-8751-d5897221b8f7" />
 
 Een ADSR envelope generator bepaalt hoe een geluid zich in de tijd ontwikkelt. Je kunt het zien als de “vorm” van een toon vanaf het moment dat een toets wordt ingedrukt tot het moment dat het geluid helemaal wegsterft. Dit is een belangrijk onderdeel van geluidssynthese, omdat het sterk bepaalt hoe natuurlijk, strak of elektronisch een geluid klinkt.
@@ -78,7 +78,7 @@ Interne condensatorspanning: 0V – 8V
 
 <img width="1069" height="477" alt="image" src="https://github.com/user-attachments/assets/8cb0fb94-fc95-4b3c-94cb-d627c811f5d8" />
 
-## Mixer
+# Mixer
 Mengt verschillende audio signalen
 
 ## Werking
@@ -92,10 +92,8 @@ De schakeling is opgebouwd als een inverterende sommator, waarbij drie ingangen 
 1X gemengd 0 - 5V
 
 
-## Voltage controlled amplifier (VCA)
+# Voltage controlled amplifier (VCA)
 Een VCA(Voltage-Controlled Amplifier) is een module in een synthesizer die het geluidsniveau (amplitude) regelt op basis van een stuurspanning bijvoorbeeld de omhullende gegenereerd door de ADSR envelope generator. Een VCA wordt gebruikt om de intensiteit van een geluidssignaal te moduleren. De VCA versterkt de geluidssignalen die al gemengd zijn in de mixer. 
-## Voltage controlled oscillator (VCO)
-<img width="253" height="336" alt="image" src="https://github.com/user-attachments/assets/a8d54021-5d08-4e27-a29a-64dd504702ce" />
 
 Dit design maakt gebruik van ‘Long tailed pair’  geschakelede NPN transistoren, toegepast in deze vorm wordt een verschilversterker gecreëerd. (zie foto schema hieronder)
 Een LTP verschilversterker bestaat uit twee NPN transistoren welke via hun emitters verbonden worden met een stroombron, in ons geval dient een stuurspanning met een serieweerstand als stroombron(zie R1 in het LTP schema). De collectors van de transistoren worden gezamenlijk gevoed via belastingsweerstanden naar de voedingsspanning(zie R2 en R3 in het LTP schema). De totale stroom blijft constant, de stroom per transistor is afhankelijk van het spanningsverschil tussen de basissen, dit is ook de input. Op de ene base zit V_(in-) en op de andere V_(in+ ).	 De output zit op de collectors, hoe groter het stroomverschil, hoe groter de spanning op de uitgang.
@@ -108,6 +106,9 @@ Output van ADSR  0 - 8V
 Envelope output: 0V – 5V (20 - 20kHz)
 
 <img width="509" height="225" alt="image" src="https://github.com/user-attachments/assets/f577598d-6d01-42d3-9870-5cc318b72634" />
+
+# Voltage controlled oscillator (VCO)
+<img width="253" height="336" alt="image" src="https://github.com/user-attachments/assets/a8d54021-5d08-4e27-a29a-64dd504702ce" />
 De VCO module is ontwikkeld door Thijn Berkhoff en Ralph Hänninger tijdens het PIB project van 2024/2025. De VCO zet de inkomende stuurspanning (CV) om in een signaal met een bijbehorende frequentie. De frequentie reageert volgens de 1V/octaaf standaard, waardoor de module direct aangestuurd kan worden door het keyboard van de synthesizer, kijk bijvoorbeeld ook naar de afbeelding van de input module, tussen elk octaaf zit een volt verschil!
 ## Werking
 Het ontwerp is opgebouwd uit drie hoofdonderdelen: de oscillator, de inputschakeling en het modulatiegebied. De kern van de module bestaat uit een zaagtandoscillator op basis van een comparator en integrator door middel van opamps. Door gebruik te maken van een converter met transistoren reageert de frequentie exponentieel op de ingangsspanning, waardoor de gewenste 1V/octaaf wordt bereikt.
@@ -118,7 +119,7 @@ Het oorspronkelijke ontwerp was bedoeld als een dual VCO, waarbij twee oscillato
 
 De module is momenteel opgebouwd op breadboard, alleen de output 2 is aangesloten omdat er geen ruimte was voor een extra output op de module, het maken van de module op een PCB is dus erg aangeraden!
 
-## Input Module
+# Input Module
 
 De input module is oorspronkelijk ontwikkeld door Patrick van Ommen en Rick Smelt tijdens het PIB project van 2024/2025 waarin de hoofdwerking gerealiseerd is en verbeterd door Martijn Scheer tijdens het 2026 Elektronica project waarin de software verbeterd is en stappen voor het uitbreiding naar polyfoon zijn uitgewerkt.
 
@@ -136,8 +137,7 @@ Het keyboard bestaat uit 25 toetsen die door een AVR128DB48-microcontroller word
 
 De output van de input module bestaat uit een toonhoogtesignaal (CV) en een gate-signaal. Deze signalen worden doorgestuurd naar de andere modules van de synthesizer, zoals de VCO en ADSR, en vormen daarmee de basis voor het genereren van geluid.
 
-## **Notities Sequencer:** 
-### Sequencer
+# Sequencer
 
 De sequencer is een onderdeel van een modulaire synthesizer. Het systeem leest analoge toonhoogte-signalen van een keyboard in, slaat deze digitaal op en speelt ze later herhalend af als een sequence.
 
@@ -196,7 +196,7 @@ Hogere resolutie voor toonopslag
 
 (!) Sequencer leek te werken, maar we weten niet hoe we hem instellen.
 
-
+## **Notities Sequencer:** 
 ### **Notities Eindversterker:**
 Eindversterker module lijkt alles aan te kloppen na testen,
 
