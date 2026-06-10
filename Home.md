@@ -92,7 +92,7 @@ De schakeling is opgebouwd als een inverterende sommator, waarbij drie ingangen 
 1X gemengd 0 - 5V
 
 
-# Module 3: Voltage controlled amplifier (VCA)
+# Module 3: VCA (Voltage controlled amplifier)
 Een VCA(Voltage-Controlled Amplifier) is een module in een synthesizer die het geluidsniveau (amplitude) regelt op basis van een stuurspanning bijvoorbeeld de omhullende gegenereerd door de ADSR envelope generator. Een VCA wordt gebruikt om de intensiteit van een geluidssignaal te moduleren. De VCA versterkt de geluidssignalen die al gemengd zijn in de mixer. 
 
 ## Werking 
@@ -110,7 +110,7 @@ Envelope output: 0V – 5V (20 - 20kHz)
 
 <img width="509" height="225" alt="image" src="https://github.com/user-attachments/assets/f577598d-6d01-42d3-9870-5cc318b72634" />
 
-#Module 4: Voltage controlled oscillator (VCO)
+#Module 3: VCO (Voltage Controlled Oscillator)
 
 De VCO module is ontwikkeld door Thijn Berkhoff en Ralph Hänninger tijdens het PIB project van 2024/2025. De VCO zet de inkomende stuurspanning (CV) om in een signaal met een bijbehorende frequentie. De frequentie reageert volgens de 1V/octaaf standaard, waardoor de module direct aangestuurd kan worden door het keyboard van de synthesizer, kijk bijvoorbeeld ook naar de afbeelding van de input module, tussen elk octaaf zit een volt verschil!
 
@@ -138,7 +138,7 @@ Output frequentie: ligt aan de finetune en octaaf offset instellingen. Meestal r
 
 <img width="379" height="306" alt="image" src="https://github.com/user-attachments/assets/bbc2506e-252d-4206-b5eb-ec150ac0c23c" />
 
-# Module 5: Input Module
+# Module 4: Input Module
 
 De input module is oorspronkelijk ontwikkeld door Patrick van Ommen en Rick Smelt tijdens het PIB project van 2024/2025 waarin de hoofdwerking gerealiseerd is en verbeterd door Martijn Scheer tijdens het 2026 Elektronica project waarin de software verbeterd is en stappen voor het uitbreiding naar polyfoon zijn uitgewerkt.
 
@@ -156,7 +156,7 @@ Het keyboard bestaat uit 25 toetsen die door een AVR128DB48-microcontroller word
 
 De output van de input module bestaat uit een toonhoogtesignaal (CV) en een gate-signaal. Deze signalen worden doorgestuurd naar de andere modules van de synthesizer, zoals de VCO en ADSR, en vormen daarmee de basis voor het genereren van geluid.
 
-# Module 6: Sequencer
+# Module 5: Sequencer
 
 De sequencer is een onderdeel van een modulaire synthesizer. Het systeem leest analoge toonhoogte-signalen van een keyboard in, slaat deze digitaal op en speelt ze later herhalend af als een sequence.
 
@@ -215,7 +215,7 @@ Hogere resolutie voor toonopslag
 
 (!) Sequencer leek te werken, maar we weten niet hoe we hem instellen.
 
-# Module 7: Power amplifier + Power supply
+# Module 6: Power amplifier + Power supply
 
 De "Pulse Soundworks" Power Amplifier is een klasse-AB eindversterker, door te kiezen voor een klasse-AB ontwerp wordt een goede balans bereikt tussen geluidskwaliteit, efficiëntie en warmteontwikkeling.
 
@@ -245,6 +245,24 @@ Speaker output: > 1 W aan 8 Ω
 Headphone output: verzwakt audiosignaal voor oordopjes of hoofdtelefoon
 Voedingsuitgangen: +12 V, -12 V, +5 V en +3,3 V
 
+# Module 7: LFO (Low Frequency Oscillator)
+## Werking
+uitleg in aantal alineas
+
+## In- en uitgangssignalen
+
+### Ingangen
+Gate input: 0V / +3.3V
+Voeding: ±12V
+Potmeters: variabele weerstand
+
+### Uitgangen
+Envelope output: 0V – 5V
+Interne condensatorspanning: 0V – 8V
+
+foto	
+	
+# Module 8: VCF(Voltage Controlled Filter)
 
 ## **Notities Sequencer:** 
 ### **Notities Eindversterker:**
