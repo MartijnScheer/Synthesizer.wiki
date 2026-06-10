@@ -1,3 +1,4 @@
+# # PROJECT SYNTHESIZER
 Welkom bij de wiki van de synthesizer! Het grote idee is om verouderde documentatie hier te vervangen met de actuele. Als stukjes niet meer van toepassing zijn, haal ze lekker weg! Dat houd het overzichtelijk voor de groepjes in de volgende projecten.  
 
 # Introductie
