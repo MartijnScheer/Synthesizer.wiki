@@ -12,11 +12,7 @@ Daarnaast worden de onderdelen die nog niet werken onderzocht en gerepareerd, pr
 
 # Uitleg per module
 
-
-#Uitleg per module (met bijvoorbeeld schemas)
-gate standaard 10ms 5v lange pulse 
-
-##ADSR Envelope generator
+## ADSR Envelope generator
 <img width="1302" height="758" alt="Attack" src="https://github.com/user-attachments/assets/fec0ea78-0400-43a2-a497-f84082a3ff77" />
 
 Verwijzen naar issues (dat de volgende groepen weten waar ze mee verder kunnen gaan)
@@ -29,7 +25,19 @@ VCO module lijkt alles aan te kloppen na testen
 Eindversterker module lijkt alles aan te kloppen na testen,
 
 ### **Notities Input:**
-Input module lijkt alles aan te kloppen na testen MAAR! is nog digitaal.
+### Input Module
+
+De input module is oorspronkelijk ontwikkeld door Patrick van Ommen en Rick Smelt tijdens het PIB-project van 2024/2025 waarin de hoofdwerking gerealiseerd is en verbeterd door Martijn Scheer tijdens het 2026 Elektronica project waarin de software verbeterd is en stappen voor het uitbreiding naar polyfoon zijn uitgewerkt.
+
+De module bestaat uit twee hoofdonderdelen: het ingebouwde keyboard en een schakelaar waarmee gekozen kan worden tussen de keyboard en een MIDI. Hierdoor kan de synthesizer zowel zelfstandig gebruikt worden als aangestuurd worden via MIDI. Op het moment van schrijven is deze werking helaas niet aanwezig. 
+Hoewel de hardware voor de MIDI aanwezig is, was de softwarematige verwerking van MIDI signalen aan het einde van de projecten van 2024/2025/2026 nog werkend.
+**Momenteel staat in de software de output vastgesteld op keyboard modus, ongeacht de stand van de schakelaar! Dit omdat de schakelaar niet goed bleek te werken, zie het tabje issues voor meer uitleg**
+
+Het keyboard bestaat uit 25 toetsen die door een AVR128DB48-microcontroller worden uitgelezen. Wanneer een toets wordt ingedrukt, wordt de bijbehorende toonhoogte omgerekend naar een analoge spanning via de ingebouwde DAC van de microcontroller, zie de afbeelding hieronder. Daarnaast wordt een gate-signaal gegenereerd om aan te geven dat een toets actief is, de gate is een puls van 5v (op het moment van schrijven is er een bug? de gate lijkt nu 3.3v te zijn) en 10ms lang.
+
+![alt](https://www.image2url.com/r2/default/images/1781092390880-23bcb144-f601-4c8c-bbcb-b64a81e20a21.png)
+
+De output van de input module bestaat uit een toonhoogtesignaal (CV) en een gate-signaal. Deze signalen worden doorgestuurd naar de andere modules van de synthesizer, zoals de VCO en ADSR, en vormen daarmee de basis voor het genereren van geluid.
 
 ### **Notities Sequencer:** 
 (!) Sequencer leek te werken, maar we weten niet hoe we hem instellen.
