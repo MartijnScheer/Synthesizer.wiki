@@ -1,4 +1,19 @@
 # # PROJECT SYNTHESIZER
+# Gemaakt door:
+**PIB 2024/2025:**
+Patrick van Ommen & Rick Smelt (INPUT)
+Roelof Zijda & Relnout strating (SEQUENCER)
+Thijn Berkhoff & Ralph Hänninger (VCO)
+Ruben Boeve (LFO)
+Ingmar Kosmeijer & Hidde Huysman (ADSR + MIXER + VCA)
+Jens Kuizenga & Diémo Rijsdijk (FILTER)
+Jeroen Middel & Matthijs vos (POWER AMPLIFIER + POWER SUPPLY)
+Roelof Zijda (BEHUIZING)
+
+**Project elektronica 2026: **
+Martijn Scheer (REVAMP INPUT MODULE +  & DOCUMENTATIE) 
+Hidde Huysmans (REVAMP ADSR + MIXER + VCA & DOCUMENTATIE)
+
 Welkom bij de wiki van de synthesizer! Het grote idee is om verouderde documentatie hier te vervangen met de actuele. Als stukjes niet meer van toepassing zijn, haal ze lekker weg! Dat houd het overzichtelijk voor de groepjes in de volgende projecten.  
 
 # Introductie
