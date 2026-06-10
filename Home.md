@@ -33,9 +33,19 @@ Daarnaast worden de onderdelen die nog niet werken onderzocht en gerepareerd, pr
 
 Verwijzen naar issues (dat de volgende groepen weten waar ze mee verder kunnen gaan)
 
-## **Status:**
-### **Notities VCO:**
-VCO module lijkt alles aan te kloppen na testen
+
+## Voltage controlled oscillator (VCO)
+### VCO Module
+
+De VCO module is ontwikkeld door Thijn Berkhoff en Ralph Hänninger tijdens het PIB project van 2024/2025. De VCO zet de inkomende stuurspanning (CV) om in een signaal met een bijbehorende frequentie. De frequentie reageert volgens de 1V/octaaf standaard, waardoor de module direct aangestuurd kan worden door het keyboard van de synthesizer, kijk bijvoorbeeld ook naar de afbeelding van de input module, tussen elk octaaf zit een volt verschil!
+
+Het ontwerp is opgebouwd uit drie hoofdonderdelen: de oscillator, de inputschakeling en het modulatiegebied. De kern van de module bestaat uit een zaagtandoscillator op basis van een comparator en integrator door middel van opamps. Door gebruik te maken van een converter met transistoren reageert de frequentie exponentieel op de ingangsspanning, waardoor de gewenste 1V/octaaf wordt bereikt.
+
+Vanuit de zaagtand worden vervolgens meerdere golfvormen gegenereerd. Door middel van een inverter en comparator kunnen naast de zaagtand ook een geïnverteerde zaagtand en een blokgolf worden geselecteerd. Daarnaast beschikt de module over schakelaars voor verschillende octaafbereiken en een "finetune" regeling waarmee de frequentie nauwkeurig kan worden afgesteld.
+
+Het oorspronkelijke ontwerp was bedoeld als een dual VCO, waarbij twee oscillatoren op één module aanwezig zijn. Beide kanalen beschikken over een eigen ingang, uitgang, octaafschakelaar en finetune regeling. Hierdoor kunnen twee verschillende signalen tegelijkertijd worden gegenereerd en gebruikt binnen de synthesizer. Dit werkt momenteel helaas nog niet, maar is wel essentieel voor het maken van een polyfoon systeem.
+
+De module is momenteel opgebouwd op breadboard, alleen de output 2 is aangesloten omdat er geen ruimte was voor een extra output op de module, het maken van de module op een PCB is dus erg aangeraden!
 
 ### **Notities Eindversterker:**
 Eindversterker module lijkt alles aan te kloppen na testen,
@@ -43,7 +53,7 @@ Eindversterker module lijkt alles aan te kloppen na testen,
 ### **Notities Input:**
 ### Input Module
 
-De input module is oorspronkelijk ontwikkeld door Patrick van Ommen en Rick Smelt tijdens het PIB-project van 2024/2025 waarin de hoofdwerking gerealiseerd is en verbeterd door Martijn Scheer tijdens het 2026 Elektronica project waarin de software verbeterd is en stappen voor het uitbreiding naar polyfoon zijn uitgewerkt.
+De input module is oorspronkelijk ontwikkeld door Patrick van Ommen en Rick Smelt tijdens het PIB project van 2024/2025 waarin de hoofdwerking gerealiseerd is en verbeterd door Martijn Scheer tijdens het 2026 Elektronica project waarin de software verbeterd is en stappen voor het uitbreiding naar polyfoon zijn uitgewerkt.
 
 De module bestaat uit twee hoofdonderdelen: het ingebouwde keyboard en een schakelaar waarmee gekozen kan worden tussen de keyboard en een MIDI. Hierdoor kan de synthesizer zowel zelfstandig gebruikt worden als aangestuurd worden via MIDI. Op het moment van schrijven is deze werking helaas niet aanwezig. 
 Hoewel de hardware voor de MIDI aanwezig is, was de softwarematige verwerking van MIDI signalen aan het einde van de projecten van 2024/2025/2026 nog werkend.
