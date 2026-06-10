@@ -29,7 +29,58 @@ Daarnaast worden de onderdelen die nog niet werken onderzocht en gerepareerd, pr
 # Uitleg per module
 
 ## ADSR Envelope generator
-<img width="945" height="308" alt="image" src="https://github.com/user-attachments/assets/f7031de3-c669-4afa-b320-436d5c71e59c" />
+###Beschrijving
+
+De ADSR-module is een envelope generator die een variërende stuurspanning genereert op basis van een gate-signaal van het keyboard.
+
+Deze spanning bepaalt hoe het volume van een geluid verandert in de tijd.
+
+####ADSR staat voor:
+
+Attack
+Decay
+Sustain
+Release
+
+##In- en uitgangssignalen
+###Ingangen
+
+Gate input: 0V / +3.3V
+Voeding: ±12V
+Potmeters: variabele weerstand
+
+###Uitgangen
+Envelope output: 0V – 5V
+Interne condensatorspanning: 0V – 8V
+
+##Werking
+
+Gate-trigger: Het gate-signaal van +3.3V wordt met transistoren omgezet naar een negatieve puls voor de trigger-pin van de NE555 timer.
+Hierdoor start de envelope.
+
+Attack: Een condensator laadt op via de attack-potmeter.
+Hoe kleiner de weerstand -> hoe sneller de condensator oplaadt -> hoe sneller de uitgangsspanning stijgt
+
+De spanning stijgt richting 8V intern en 5V aan de uitgang
+
+Decay: Wanneer de condensatorspanning de threshold van de 555 bereikt:
+schakelt het IC over
+begint de condensator gedeeltelijk te ontladen
+De spanning daalt naar het sustain-niveau.
+
+Sustain: Tijdens sustain blijft de spanning constant zolang de gate actief blijft.
+Het sustain-niveau bepaalt hoe hoog het uitgangssignaal blijft tijdens het vasthouden van een toets.
+
+Release: Wanneer het gate-signaal terug naar 0V gaat: reset de 555 timer en 
+ontlaadt de condensator via de release-potmeter
+Hierdoor daalt de uitgangsspanning langzaam terug naar 0V.
+
+
+afzonderlijke regeling van Attack, Decay, Sustain en Release
+correcte envelope-vorm
+instelbare timing en sustain-niveaus
+<img width="1069" height="477" alt="image" src="https://github.com/user-attachments/assets/8cb0fb94-fc95-4b3c-94cb-d627c811f5d8" />
+foto 
 
 Verwijzen naar issues (dat de volgende groepen weten waar ze mee verder kunnen gaan)
 
@@ -65,8 +116,8 @@ Het keyboard bestaat uit 25 toetsen die door een AVR128DB48-microcontroller word
 
 De output van de input module bestaat uit een toonhoogtesignaal (CV) en een gate-signaal. Deze signalen worden doorgestuurd naar de andere modules van de synthesizer, zoals de VCO en ADSR, en vormen daarmee de basis voor het genereren van geluid.
 
-### **Notities Sequencer:** 
-# Sequencer
+## **Notities Sequencer:** 
+### Sequencer
 
 De sequencer is een onderdeel van een modulaire synthesizer. Het systeem leest analoge toonhoogte-signalen van een keyboard in, slaat deze digitaal op en speelt ze later herhalend af als een sequence.
 
@@ -74,37 +125,37 @@ De sequencer ondersteunt meerdere modi:Recording, Play & Replace
 
 Daarnaast kan de afspeelsnelheid (BPM) aangepast worden met een potentiometer en geven LED’s visuele feedback over de huidige positie of status.
 
-# Werking
+### Werking
 Input
 De sequencer ontvangt twee signalen: Toonhoogte-signaal en Gate-signaal
 
 Het toonhoogte-signaal bepaalt welke noot gespeeld wordt.
 Het gate-signaal geeft aan wanneer een toets wordt ingedrukt.
 
-# ADC
+#### ADC
 
 Het inkomende analoge toon-signaal wordt ingelezen via de ADC van de microcontroller.
 Omdat de ingangsspanning hoger kan zijn dan de maximale ADC-spanning, wordt eerst een spanningsdeler toegepast.
 
-# Opslag
+##### Opslag
 
 De gemeten toonwaardes worden opgeslagen in een array in het geheugen van de microcontroller.
 
 Elke stap in de sequence bevat een 10-bit waarde.
 
-DAC
+####DAC
 
 Tijdens het afspelen worden de opgeslagen waardes via de DAC terug omgezet naar een analoog spanningssignaal.
 
 Dit signaal wordt gebruikt om een VCO (Voltage Controlled Oscillator) aan te sturen.
 
-# Gate generatie
+#### Gate generatie
 
 Tijdens playback genereert de sequencer zelf een nieuw gate-signaal.
 
 Bij iedere nieuwe noot wordt de gate kort laag gemaakt en daarna weer hoog gezet, zodat externe modules weten dat een nieuwe toon gestart is.
 
-# States
+### States
 Recording: Leest ADC-waardes in en slaat deze op.
 Play: Speelt opgeslagen waardes af via de DAC.
 Replace: Speelt de huidige sequence af en overschrijft tegelijk bestaande noten.
