@@ -271,6 +271,13 @@ Drie identieke gebufferde outputs
 <img width="1099" height="295" alt="image" src="https://github.com/user-attachments/assets/6f277469-f272-40ef-aa36-1cc43a86ff55" />
 	
 # Module 8: VCF(Voltage Controlled Filter)
+De VCF (Voltage Controlled Filter) is een spanningsgestuurde filtermodule voor een modulaire synthesizer. De module filtert bepaalde frequenties uit een audiosignaal en kan de kantelfrequentie aanpassen met een potmeter een externe control spanning. De module kan zowel als LPF als HDF worden ingesteld.
+## Werking
+De VCF werkt door bepaalde frequenties uit een audiosignaal weg te filteren. Het ingangssignaal gaat eerst door een diode ladder.(Het ingangssignaal wordt eerst verzwakt en voorzien van een offset zodat de diodeladder correct werkt binnen het juiste spanningsgebied.) In deze schakeling gedragen diodes zich als spanningsafhankelijke weerstanden. Door de spanning over de diodes te veranderen verandert ook de weerstand van het filter.
+
+Hierdoor verschuift de kantelfrequentie van het filter. Bij een low-pass filter worden hoge frequenties verzwakt en blijven lage frequenties over. Bij een high-pass filter gebeurt juist het tegenovergestelde. Dit veranderd de klank heel erg uiteraard.
+
+De kantelfrequentie kan aangepast worden met een potmeter of met een externe control spanning. Daardoor kan het filter automatisch bewegen tijdens het spelen, wat typische synthesizer-effecten zoals sweeps oplevert.
 
 ## **Notities Sequencer:** 
 ### **Notities Eindversterker:**
