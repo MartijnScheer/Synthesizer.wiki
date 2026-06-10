@@ -6,7 +6,11 @@ Tijdens het PIB-project van 2024/2025 is er een synthesizer gemaakt. Aan het ein
 
 In 2026 is daarom, onder begeleiding van Bart Snijder, tijdens de minor elektronica een vervolgproject gestart. Het doel van dit project is om de bestaande synthesizer te herstellen en te verbeteren. Daarbij wordt eerst alle beschikbare documentatie verzameld en geplaatst in deze openbare GitHub (mapje documentatie 2024/2025), en de belangrijkste / meest actuele informatie gefilterd in deze wiki zodat toekomstige groepen eenvoudig verder kunnen werken aan het project.
 
-Daarnaast worden de onderdelen die nog niet werken onderzocht en gerepareerd, problemen waar wij niet aan toe gekomen zijn staat onder issues, en het lijkt ons handig als die traditie wordt doorgevoerd voor goed overzicht! Het uiteindelijke doel van het 2026 project is om de synthesizer weer werkend te krijgen en daadwerkelijk geluid te laten produceren. Op deze manier wordt niet alleen het bestaande werk behouden, maar wordt er ook een goede basis gelegd voor toekomstige uitbreidingen.
+Daarnaast worden de onderdelen die nog niet werken onderzocht en gerepareerd, problemen waar wij niet aan toe gekomen zijn staat onder issues, en het lijkt ons handig als die traditie wordt doorgevoerd voor goed overzicht! Het uiteindelijke doel van het 2026 project is om de synthesizer weer werkend te krijgen en daadwerkelijk geluid te laten produceren. 
+
+![alt](https://www.image2url.com/r2/default/images/1781090389377-c58cb061-24d6-4a19-b808-d10436d3d412.jpeg)
+
+# Uitleg per module
 
 
 #Uitleg per module (met bijvoorbeeld schemas)
