@@ -246,21 +246,29 @@ Headphone output: verzwakt audiosignaal voor oordopjes of hoofdtelefoon
 Voedingsuitgangen: +12 V, -12 V, +5 V en +3,3 V
 
 # Module 7: LFO (Low Frequency Oscillator)
+De LFO is een laagfrequente oscillator voor een modulaire synthesizer. De module genereert variërende spanningen waarmee andere modules gemoduleerd kunnen worden. Hiermee kunnen verschillende effecten, zoals bijvoorbeeld vibrato, gemaakt worden.
 ## Werking
-uitleg in aantal alineas
+De LFO is volledig analoog opgebouwd met opamps. Met als basis een simpele oscillator. Hierin laadt en ontlaadt een condensator zichzelf steeds via een weerstand. De opamp schakelt daarbij steeds tussen de positieve en negatieve voedingsspanning, waardoor een oscillerend signaal ontstaat.
 
+Met een potmeter wordt op- en aflaad de weerstand aangepast. Hierdoor verandert de snelheid waarmee de condensator oplaadt en ontlaadt. Daarmee wordt dus ook de frequentie van de LFO geregeld.
+
+De schakeling genereert eerst een blokgolf en een driehoek.
+De driehoekgolf wordt daarna via diodes afgerond zodat een sinusachtige golf ontstaat. Door de verschillende paden te kiezen kan je dan dus kiezen tussen een driehoek, blokgolf of sinus- vormig signaal
+
+Na de golfselectie wordt het signaal verder aangepast met amplituderegeling (hoe sterk het signaal is) en offset (het signaal omhoog verschuiven)
+De module heeft uiteindelijk drie gebufferde outputs zodat meerdere modules tegelijk aangesloten kunnen worden.
 ## In- en uitgangssignalen
 
 ### Ingangen
-Gate input: 0V / +3.3V
 Voeding: ±12V
-Potmeters: variabele weerstand
-
 ### Uitgangen
-Envelope output: 0V – 5V
-Interne condensatorspanning: 0V – 8V
+Signaal met driehoek, blokgolf of sinus- vorm
+Regelbare amplitude: ongeveer 0V tot 2.2V
+Offset: 0V tot +1.5V
+Maximale uitgangsspanning: ongeveer 5.5V
+Drie identieke gebufferde outputs
 
-foto	
+<img width="1099" height="295" alt="image" src="https://github.com/user-attachments/assets/6f277469-f272-40ef-aa36-1cc43a86ff55" />
 	
 # Module 8: VCF(Voltage Controlled Filter)
 
