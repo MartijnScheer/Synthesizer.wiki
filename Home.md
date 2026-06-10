@@ -79,10 +79,12 @@ Hierdoor daalt de uitgangsspanning langzaam terug naar 0V.
 afzonderlijke regeling van Attack, Decay, Sustain en Release
 correcte envelope-vorm
 instelbare timing en sustain-niveaus
-<img width="1069" height="477" alt="image" src="https://github.com/user-attachments/assets/8cb0fb94-fc95-4b3c-94cb-d627c811f5d8" />
-foto 
 
-Verwijzen naar issues (dat de volgende groepen weten waar ze mee verder kunnen gaan)
+
+<img width="1069" height="477" alt="image" src="https://github.com/user-attachments/assets/8cb0fb94-fc95-4b3c-94cb-d627c811f5d8" />
+
+
+[Verwijzen naar issues (dat de volgende groepen weten waar ze mee verder kunnen gaan)]
 
 
 ## Voltage controlled oscillator (VCO)
