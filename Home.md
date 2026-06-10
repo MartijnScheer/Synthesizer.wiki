@@ -105,7 +105,6 @@ Een LTP verschilversterker bestaat uit twee NPN transistoren welke via hun emitt
 Output van ADSR  0 - 8V
 
 ### Uitgangen
-<img width="513" height="675" alt="image" src="https://github.com/user-attachments/assets/c330bf08-3ccb-4254-a849-e46575c89590" />
 
 Envelope output: 0V – 5V (20 - 20kHz)
 
@@ -114,15 +113,6 @@ Envelope output: 0V – 5V (20 - 20kHz)
 ## Voltage controlled oscillator (VCO)
 
 De VCO module is ontwikkeld door Thijn Berkhoff en Ralph Hänninger tijdens het PIB project van 2024/2025. De VCO zet de inkomende stuurspanning (CV) om in een signaal met een bijbehorende frequentie. De frequentie reageert volgens de 1V/octaaf standaard, waardoor de module direct aangestuurd kan worden door het keyboard van de synthesizer, kijk bijvoorbeeld ook naar de afbeelding van de input module, tussen elk octaaf zit een volt verschil!
-## In- en uitgangssignalen
-
-### Ingangen
-CV Spanning: 0 tot 3.3V (zie input module)
-Voeding: ±12V
-
-### Uitgangen
-VCO output: tussen -2.2v en 2.2v
-Output frequentie: ligt aan de finetune en octaaf offset instellingen. Meestal rond de 50hz (nog even nameten!)
 
 ## Werking
 
@@ -135,6 +125,17 @@ Vanuit de zaagtand worden vervolgens meerdere golfvormen gegenereerd. Door midde
 Het oorspronkelijke ontwerp was bedoeld als een dual VCO, waarbij twee oscillatoren op één module aanwezig zijn. Beide kanalen beschikken over een eigen ingang, uitgang, octaafschakelaar en finetune regeling. Hierdoor kunnen twee verschillende signalen tegelijkertijd worden gegenereerd en gebruikt binnen de synthesizer. Dit werkt momenteel helaas nog niet, maar is wel essentieel voor het maken van een polyfoon systeem.
 
 De module is momenteel opgebouwd op breadboard, alleen de output 2 is aangesloten omdat er geen ruimte was voor een extra output op de module, het maken van de module op een PCB is dus erg aangeraden!
+
+## In- en uitgangssignalen
+### Ingangen
+CV Spanning: 0 tot 3.3V (zie input module)
+Voeding: ±12V
+
+### Uitgangen
+VCO output: tussen -2.2v en 2.2v
+Output frequentie: ligt aan de finetune en octaaf offset instellingen. Meestal rond de 50hz (nog even nameten!)
+
+<img width="1137" height="917" alt="image" src="https://github.com/user-attachments/assets/bbc2506e-252d-4206-b5eb-ec150ac0c23c" />
 
 # Input Module
 
