@@ -215,6 +215,37 @@ Hogere resolutie voor toonopslag
 
 (!) Sequencer leek te werken, maar we weten niet hoe we hem instellen.
 
+# Power amplifier + Power supply
+
+De "Pulse Soundworks" Power Amplifier is een klasse-AB eindversterker, door te kiezen voor een klasse-AB ontwerp wordt een goede balans bereikt tussen geluidskwaliteit, efficiëntie en warmteontwikkeling.
+
+Naast de eindversterker is ook een voedingsmodule ontworpen. Deze zet de spanning van de trafo om naar meerdere stabiele voedingsspanningen die gebruikt worden door zowel de versterker als andere onderdelen van de synthesizer.
+
+## Werking
+<img width="763" height="263" alt="image" src="https://github.com/user-attachments/assets/9fb0eb1a-0d83-49e0-9357-373cd6c0b133" />
+<img width="577" height="429" alt="image" src="https://github.com/user-attachments/assets/900bcbc5-ca81-4f53-9154-240b5c46db5e" />
+
+Het audiosignaal komt eerst binnen via een hoogdoorlaatfilter dat DC ruis verwijdert. Daarna gaat het signaal door een buffer zodat de bron niet belast wordt. Met de volumepotmeter kan vervolgens het gewenste geluidsniveau worden ingesteld.
+
+Na deze voorbewerking wordt het signaal versterkt door een opamp die als spanningsversterker werkt. Vervolgens sturen de drivertransistoren de MOSFET eindtrap aan. Deze eindtrap bestaat uit een IRF540N en een IRF9540N die samen het benodigde uitgangsvermogen leveren aan de luidspreker of hoofdtelefoon.
+
+De voeding maakt gebruik van een transformator die 230 V AC omzet naar 12 VDC. Met behulp van gelijkrichters, afvlakcondensatoren en spanningsregelaars worden hieruit stabiele positieve en negatieve voedingsspanningen gemaakt. Deze spanningen worden gebruikt door de eindversterker en de overige elektronica van de synthesizer.
+
+## In- en uitgangssignalen
+
+### Ingangen
+
+Audio input: 5 Vpp
+Voeding: 18VAC vanuit trafo wordt gelijkgericht naar 12VDC
+Volume regeling: 10 kΩ logaritmische potmeter
+
+### Uitgangen
+
+Speaker output: > 1 W aan 8 Ω
+Headphone output: verzwakt audiosignaal voor oordopjes of hoofdtelefoon
+Voedingsuitgangen: +12 V, -12 V, +5 V en +3,3 V
+
+
 ## **Notities Sequencer:** 
 ### **Notities Eindversterker:**
 Eindversterker module lijkt alles aan te kloppen na testen,
