@@ -222,8 +222,8 @@ De "Pulse Soundworks" Power Amplifier is een klasse-AB eindversterker, door te k
 Naast de eindversterker is ook een voedingsmodule ontworpen. Deze zet de spanning van de trafo om naar meerdere stabiele voedingsspanningen die gebruikt worden door zowel de versterker als andere onderdelen van de synthesizer.
 
 ## Werking
-<img width="763" height="263" alt="image" src="https://github.com/user-attachments/assets/9fb0eb1a-0d83-49e0-9357-373cd6c0b133" />
-<img width="577" height="429" alt="image" src="https://github.com/user-attachments/assets/900bcbc5-ca81-4f53-9154-240b5c46db5e" />
+<img width="250" height="88" alt="image" src="https://github.com/user-attachments/assets/9fb0eb1a-0d83-49e0-9357-373cd6c0b133" />
+<img width="192" height="143" alt="image" src="https://github.com/user-attachments/assets/900bcbc5-ca81-4f53-9154-240b5c46db5e" />
 
 Het audiosignaal komt eerst binnen via een hoogdoorlaatfilter dat DC ruis verwijdert. Daarna gaat het signaal door een buffer zodat de bron niet belast wordt. Met de volumepotmeter kan vervolgens het gewenste geluidsniveau worden ingesteld.
 
