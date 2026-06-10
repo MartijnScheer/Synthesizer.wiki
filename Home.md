@@ -240,8 +240,58 @@ Actieve mixer van maken.
 ### **Notities VCA:**
 VCA lijkt geen goeie input te krijgen doordat er niet gebufferd wordt.
 
-### **Notities Power amp + power supply:**
+# Power amp + power supply (Eindversterker)
 De voeding die binnenkomt op de 18VAC 50Hz, voedingkabels lijken per module te verschillen, als de module niet meer werkt, zekering checken, deze brand snel door (uit ervaring). Mosfet (uitzoeken welke!) wordt ook vrij warm  
+
+De "Pulse Soundworks Power Amplifier" is een klasse AB eindversterker met een symmetrische voeding, ontworpen voor gebruik in een modulaire synthesizer. De voeding levert zowel een positieve als negatieve spanning, waardoor de versterker audio-signalen rondom 0 V kan versterken zonder uitgangscondensator.
+
+Voor het versterkerontwerp werden verschillende versterkerklassen vergeleken:
+
+* **Klasse A**: goede geluidskwaliteit maar zeer produceert veel warmte.
+* **Klasse B**: al minder warmte, maar veroorzaakt vervorming rond het nulpunt.
+* **Klasse C**: ongeschikt voor audio vanwege sterke vervorming.
+* **Klasse D**: zeer goed met warmte, maar complexer om goed te ontwerpen.
+* **Klasse AB**: combineert de voordelen van klasse A en B en werd daarom gekozen.
+
+## Ingangen
+Voeding: 18Vac
+Ingangssignaal: 5 Vpp
+## Uitgangen
+Uitgangsvermogen: >1 W bij 8 Ω
+Versterking: 10 dB
+Ruststroom: 120 mA
+Hoogdoorlaatfilter: 5 Hz
+
+## Werking
+
+De versterker bestaat uit drie delen:
+1. **Voorbewerking van het audiosignaal**
+   * Hoogdoorlaatfilter verwijdert ruis.
+   * Buffer opamp voorkomt belasting van voorgaande schakelingen.
+   * Logaritmische 10 kΩ volumeregelaar.
+
+2. **Spanningsversterker**
+
+   * Niet-inverterende opampversterker met instelbare versterking.
+
+3. **Driver en eindtrap**
+
+   * Drivertransistoren (BD139 en BD140) regelen de ruststroom.
+   * Eindtrap gebruikt MOSFET's IRF540N en IRF9540N in een push-pull configuratie.
+   * Stabiliteitsnetwerken voorkomen oscillaties en ongewenste effecten van de luidsprekerbelasting.
+
+Daarnaast kan worden geschakeld tussen een luidsprekeruitgang (8 Ω) en een hoofdtelefoonuitgang met verzwakker.
+
+## Voedingsmodule
+
+De voeding gebruikt een transformator die 230 VAC omzet naar 18 VAC. Vervolgens wordt deze spanning gelijkgericht en afgevlakt met grote elektrolytische condensatoren naar 12VDC.
+Deze module zorgt voor:
+  * +12 V
+  * -12 V
+  * +5 V
+  * +3,3 V
+Er zijn aparte PCB's gemaakt voor de eindversterker en de voeding, bij het afregelen moet de ruststroom worden ingesteld op ongeveer 120 mA door de instelpotmeters af te regelen terwijl een stroommeter in serie met de voeding is aangesloten.
+
 
 ##Conclusie
 kort overzicht van alles
