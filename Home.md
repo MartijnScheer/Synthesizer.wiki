@@ -95,6 +95,8 @@ De schakeling is opgebouwd als een inverterende sommator, waarbij drie ingangen 
 # Voltage controlled amplifier (VCA)
 Een VCA(Voltage-Controlled Amplifier) is een module in een synthesizer die het geluidsniveau (amplitude) regelt op basis van een stuurspanning bijvoorbeeld de omhullende gegenereerd door de ADSR envelope generator. Een VCA wordt gebruikt om de intensiteit van een geluidssignaal te moduleren. De VCA versterkt de geluidssignalen die al gemengd zijn in de mixer. 
 
+## Werking 
+
 Dit design maakt gebruik van ‘Long tailed pair’  geschakelede NPN transistoren, toegepast in deze vorm wordt een verschilversterker gecreëerd. (zie foto schema hieronder)
 Een LTP verschilversterker bestaat uit twee NPN transistoren welke via hun emitters verbonden worden met een stroombron, in ons geval dient een stuurspanning met een serieweerstand als stroombron(zie R1 in het LTP schema). De collectors van de transistoren worden gezamenlijk gevoed via belastingsweerstanden naar de voedingsspanning(zie R2 en R3 in het LTP schema). De totale stroom blijft constant, de stroom per transistor is afhankelijk van het spanningsverschil tussen de basissen, dit is ook de input. Op de ene base zit V_(in-) en op de andere V_(in+ ).	 De output zit op de collectors, hoe groter het stroomverschil, hoe groter de spanning op de uitgang.
 
