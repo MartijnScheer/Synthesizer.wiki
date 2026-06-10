@@ -29,7 +29,7 @@ Daarnaast worden de onderdelen die nog niet werken onderzocht en gerepareerd, pr
 # Uitleg per module
 
 ## ADSR Envelope generator
-<img width="1302" height="758" alt="Attack" src="https://github.com/user-attachments/assets/fec0ea78-0400-43a2-a497-f84082a3ff77" />
+<img width="945" height="308" alt="image" src="https://github.com/user-attachments/assets/f7031de3-c669-4afa-b320-436d5c71e59c" />
 
 Verwijzen naar issues (dat de volgende groepen weten waar ze mee verder kunnen gaan)
 
