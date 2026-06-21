@@ -280,8 +280,20 @@ Hierdoor verschuift de kantelfrequentie van het filter. Bij een low-pass filter 
 De kantelfrequentie kan aangepast worden met een potmeter of met een externe control spanning. Daardoor kan het filter automatisch bewegen tijdens het spelen, wat typische synthesizer-effecten zoals sweeps oplevert.
 
 ## **Notities Sequencer:** 
+De Sequencer werkt niet, dit is nagevraagd aan de originele groep, die heeft vermeld dat deze het wel heeft gedaan maar met een afwijking van 20-30%.
+Dit is echter niet wat we hebben kunnen meten. Door te meten op de Gate van de uitgang meet je tijdens het recorden en replacen wel direct de gate. maar niet het signaal (gewoon 0). Tijdens het signaal opslaan lukt het niet om het patroon terug te zien. Dus het lijkt ook niet alsof recorden werkt.
+
+De lampjes werken wel en reageren wel op de bpm die je instelt. Dit is een interresante module om een project over te kunnen doen. Aangezien het nog een mysterie is waarom deze module het niet doet.
+
+### **Algemene notities:**
+Wanneer er geen toets wordt gespeeld is er ruis op de ingang van de VCO. Deze ruis lijkt ook al te worden geoscilleerd waardoor je de brom hoort.
+Voor de VCO is het misschien een idee om een hoogdoorlaat filter van bijvoorbeeld >5hz te doen om de ruis eruit te filteren / al flink indammen.
+
+### **Notities Filter** 
+Het filter werkt exponentieel, echter werken de frequenties die uit de modules komen lineair. Hierdoor is het vrijwel onmogelijk om het filter af te stemmen om ruis of een mooi signaal te maken. Zo is bijvoorbeeld het uitfilteren van de ruis met een hoogdoorlaatfilter erg moeilijk omdat op het moment dat deze afgestemd is om de ruis te filteren, het toetsenbord ook al flink gedempt is. 
+
 ### **Notities Eindversterker:**
-Eindversterker module lijkt alles aan te kloppen na testen,
+Eindversterker module lijkt alles aan te kloppen na testen. Kleine demping voor koptelefoon (dat hoort). 
 
 ### **Notities Input:**
 De input module werkt per 2026 de software door gebruik van Arrays die de ingedrukte toetsen in volgorde bijhoud. Het programmeren van de PCB
@@ -311,10 +323,10 @@ Om beide kanalen werkend te krijgen, zijn de meest voor de hand liggende opties:
 
 
 ### **Notities ADSR:**
-ADSR zijn nog onbekende fouten. 
+ADSR zijn nog onbekende fouten. Hiddeh ff iets bijtypen
 
 ### **Notities Mixer:**
-Actieve mixer van maken.
+Actieve mixer van maken. Hiddeh ff iets bijtypen
 
 ### **Notities VCA:**
 VCA lijkt geen goeie input te krijgen doordat er niet gebufferd wordt.
