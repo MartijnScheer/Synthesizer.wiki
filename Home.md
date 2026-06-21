@@ -319,4 +319,4 @@ Actieve mixer van maken.
 VCA lijkt geen goeie input te krijgen doordat er niet gebufferd wordt.
 
 ### **Notities Power amp + power supply:**
-De voeding die binnenkomt op de 18VAC 50Hz, voedingkabels lijken per module te verschillen, als de module niet meer werkt, zekering checken, deze brand snel door (uit ervaring). Mosfet (uitzoeken welke!) wordt ook vrij warm  
+De voeding die binnenkomt op de 18VAC 50Hz, voedingkabels lijken per module te verschillen, als de module niet meer werkt, zekering checken, deze brand snel door (uit ervaring). Mosfet wordt ook wel warm, hierom is het aangeraden om wellicht een extra koellichaampje op deze mosfet te monteren.   
