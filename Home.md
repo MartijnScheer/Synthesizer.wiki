@@ -291,6 +291,7 @@ Als de Midi dus werkende gemaakt moet worden, zit er in deze software helemaal g
 
 Verder is er een onderzoek gedaan naar parafonie. Dit houd in dat er meerdere CV spanningen uit de input module komen, waardoor je bijvoorbeeld akkoorden kunt spelen. In het kort moet het volgende hiervoor nog gebeuren: 
 1. Input module software moet worden aangepast om plekken in de array een aparte CV spanning en Output geven. 
+1B: Er is maar 1 DAC 10 bit aanwezig op de AVR128db48. Voor Parafonie heb je meer uitgangen nodig. Dit kan met een PWM met een filter of een extern bordje die je bijvoorbeeld met I2C kan aansturen.
 2. PCB input module moet opnieuw gemaakt worden om meer CV outputs te ondersteunen. 
 3. VCO module moet meer ingangen ondersteunen om elke CV spanning zijn eigen oscillatie te geven.
 4. Deze moeten weer gecombineerd worden in de Mixer module. Deze werkt momenteel niet omdat deze niet gebufferd wordt. Ook is deze module afhankelijk
