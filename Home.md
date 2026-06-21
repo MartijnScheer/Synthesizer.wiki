@@ -284,6 +284,20 @@ De kantelfrequentie kan aangepast worden met een potmeter of met een externe con
 Eindversterker module lijkt alles aan te kloppen na testen,
 
 ### **Notities Input:**
+De input module werkt per 2026 de software door gebruik van Arrays die de ingedrukte toetsen in volgorde bijhoud. Het programmeren van de PCB
+die zich rechtsonder (onder de basisplaat) bevind is getest en werkt nog. Hiervoor kun je bij het Lab een UPDI programmeren vragen om de pins te programmeren. 
+De gebruikte software is MPlab, voor de meest actuele softwarefiles kijk in het mapje "Software" in het mapje "Documentatie 2026", MAAR! let hier op dat deze software de meest actuele software is die op de PCB staat. Hiervoor is de MIDI functie compleet geschrapt.
+Als de Midi dus werkende gemaakt moet worden, zit er in deze software helemaal gedachte daarin gestopt! De switch knop is ook in beide gevallen geprogrammeerd op keyboard modus (er is een fout in of hardwarematig of softwarematig de knop!)
+
+Verder is er een onderzoek gedaan naar parafonie. Dit houd in dat er meerdere CV spanningen uit de input module komen, waardoor je bijvoorbeeld akkoorden kunt spelen. In het kort moet het volgende hiervoor nog gebeuren: 
+1. Input module software moet worden aangepast om plekken in de array een aparte CV spanning en Output geven. 
+2. PCB input module moet opnieuw gemaakt worden om meer CV outputs te ondersteunen. 
+3. VCO module moet meer ingangen ondersteunen om elke CV spanning zijn eigen oscillatie te geven.
+4. Deze moeten weer gecombineerd worden in de Mixer module. Deze werkt momenteel niet omdat deze niet gebufferd wordt. Ook is deze module afhankelijk
+van de werking van de VCA en de ADSR module, deze werken momenteel ook nog niet. DUS! Het is belangrijk om een de ADSR + Mixer + VCA module werkende te krijgen, voordat er wordt gekeken naar parafonie. Nouja, niks hoeft, maar is wel aangeraden.
+
+Kijk het mapje "Vooronderzoek poly/parafonie" in het mapje "Documentatie 2026" voor meer informatie hierover. 
+
 ### **Notities LFO:**
 **(7-5-2026)** De LFO werkt momenteel alleen via output 2. Output 1 zit aan de onderzijde en is niet aangesloten op het breadboard. Het lijkt erop dat de huidige module onder tijdsdruk is ontworpen, waarbij de focus lag op één werkend kanaal.
 
@@ -306,6 +320,3 @@ VCA lijkt geen goeie input te krijgen doordat er niet gebufferd wordt.
 
 ### **Notities Power amp + power supply:**
 De voeding die binnenkomt op de 18VAC 50Hz, voedingkabels lijken per module te verschillen, als de module niet meer werkt, zekering checken, deze brand snel door (uit ervaring). Mosfet (uitzoeken welke!) wordt ook vrij warm  
-
-##Conclusie
-kort overzicht van alles
